@@ -1,0 +1,5 @@
+{
+  "name": "Prompt Optimizer Pro",
+  "description": "An application that leverages the Gemini API to analyze and refine user-provided prompts, making them more effective, clear, and detailed for large language models.",
+  "requestFramePermissions": []
+}
